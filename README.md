@@ -12,8 +12,8 @@ A layered, integrated view of a Martian landing site that helps future crews pla
 ## Quick start
 
 ```bash
-git clone https://github.com/vj6448403-arch/marswalk-atlas..git
-cd marswalk-atlas.
+git clone https://github.com/vj6448403-arch/marswalk-atlas.git
+cd marswalk-atlas
 npm install
 npm start          # http://localhost:3000 (needs internet for NASA tiles and APIs)
 npm test
